@@ -1,0 +1,18 @@
+ESTAGIÁRIO(A) DE TI
+
+Descrição da vaga:
+- Apoiar no desenvolvimento, manutenção e melhoria de sistemas internos;
+- Auxiliar na identificação, análise e correção de erros em aplicações;
+- Participar da realização de testes e validação de funcionalidades;
+- Apoiar na implementação de novas funcionalidades e melhorias nos sistemas;
+- Auxiliar na elaboração de documentações técnicas e acompanhamento de demandas de desenvolvimento;
+- Colaborar com a equipe de TI na análise e solução de problemas relacionados aos sistemas corporativos.
+
+Requisitos:
+- Cursando Ensino Superior em Sistemas de Informação, Ciência da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas;
+- Conhecimento básico em lógica de programação e linguagens de desenvolvimento;
+- Noções de banco de dados e SQL;
+- Conhecimento básico em desenvolvimento de sistemas e aplicações;
+- Boa capacidade analítica, organização e raciocínio lógico;
+- Interesse em desenvolver-se na área de Sistemas e Desenvolvimento;
+- Disponibilidade para estagiar 06 horas diárias.
